@@ -19,7 +19,7 @@ Components
 * subscription-controller
 
 ### Routes
-* activity
+* [activity](https://github.com/danieljahn1/reminizent/wiki/Routes---Activity)
 * admins
 * contactactivity
 * customer
