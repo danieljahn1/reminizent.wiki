@@ -20,7 +20,7 @@ Components
 
 ### Routes
 * [activity](https://github.com/danieljahn1/reminizent/wiki/Routes---Activity)
-* admins
+* [admins](https://github.com/danieljahn1/reminizent/wiki/Routes:-Admins)
 * contactactivity
 * customer
 * subscription
