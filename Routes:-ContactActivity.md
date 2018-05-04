@@ -26,7 +26,7 @@ Controls the routes for accessing a customer/lead's ContactActivity within the C
    Calls the ```getByContactMethod``` function in the contactactivity-controller. Must include the contact method in the API call.
 
 ##### POST Request
-``` http://localhost:3000/contactactivity/ ```
+* ``` http://localhost:3000/contactactivity/ ```
 
    Calls the ```create``` function in the contactactivity-controller.
 
