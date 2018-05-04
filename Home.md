@@ -23,7 +23,7 @@ Components
 * [admins](https://github.com/danieljahn1/reminizent/wiki/Routes:-Admins)
 * [contactactivity](https://github.com/danieljahn1/reminizent/wiki/Routes:-ContactActivity)
 * [customer](https://github.com/danieljahn1/reminizent/wiki/Routes:-Customer)
-* subscription
+* [subscription](https://github.com/danieljahn1/reminizent/wiki/Routes:-Subscriptions)
 
 ### SQL Server
 * All respective select, insert, update and delete queries are stored within their own stored procedures for each API call.
