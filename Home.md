@@ -22,7 +22,7 @@ Components
 * [activity](https://github.com/danieljahn1/reminizent/wiki/Routes---Activity)
 * [admins](https://github.com/danieljahn1/reminizent/wiki/Routes:-Admins)
 * [contactactivity](https://github.com/danieljahn1/reminizent/wiki/Routes:-ContactActivity)
-* customer
+* [customer](https://github.com/danieljahn1/reminizent/wiki/Routes:-Customer)
 * subscription
 
 ### SQL Server
